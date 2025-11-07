@@ -10,7 +10,7 @@ public class PromedioNotas {
         Scanner scanner = new Scanner(System.in);
 
         //int resultado=0;
-        //Este for recorre todo el bucle y guarda las notas necesarias
+        //Este for recorre el bucle y nos pide la nota necesaria
         for (int i = 0; i < notas.length; i++) {
             System.out.println("Dime la nota" + (i + 1));
             notas[i] = scanner.nextInt();
