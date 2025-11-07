@@ -25,7 +25,7 @@ public class PromedioNotas {
         /*for (int j=0; i <notas.length; j++){
          resultado +=j
          */
-        for (double j : notas) {
+        for (int j : notas) {
             media += j;
         }
         media = media / NUM_NOTAS;
@@ -51,6 +51,6 @@ public class PromedioNotas {
             System.out.println("La nota " + (i+1) + " es " + notas[i]);
             i++;
         }
-
+        scanner.close();
     }
 }
